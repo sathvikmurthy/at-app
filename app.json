@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "reger",
+    "name": "Hallothon",
     "slug": "reger",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -24,10 +24,16 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#FFFFFF"
-      }
+      },
+      "package": "com.hallothon.pesu"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f8152217-45d9-4682-b409-85d5a3de852f"
+      }
     }
   }
 }
